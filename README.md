@@ -8,11 +8,11 @@ My work spans C#/.NET applications, Python-based computer vision and optimisatio
 
 ## Known Sky
 
-Known Sky is an offline Windows study app I designed to make it easier to see how topics fit together. Subjects become galaxies on an interactive map, with notes, annotated diagrams and recall questions on the objects you explore. It includes an exam and interview planner and a sample C# and Java handbook.
+Known Sky is an offline study atlas for Windows that makes it easier to see how topics fit together. Subjects become galaxies on an interactive map, with notes, annotated diagrams and recall questions on the objects you explore. It includes an exam and interview planner and a sample C# and Java handbook.
 
 I designed the study experience and directed the AI-assisted implementation in C#, .NET 10 and WPF.
 
-[View source and setup guide](https://github.com/DarianRobert/DarianRobert.github.io/tree/main/projects/known-sky) · [Download for Windows x64](https://github.com/DarianRobert/DarianRobert.github.io/releases/download/known-sky-v1.5.1/Known_Sky_Windows_x64.zip) · [See the map preview](https://darianrobert.github.io/#known-sky-title)
+[View source and setup guide](https://github.com/DarianRobert/Known-Sky) · [Download for Windows x64](https://github.com/DarianRobert/Known-Sky/releases/download/v1.5.1/Known_Sky_Windows_x64.zip) · [See the map preview](https://darianrobert.github.io/#known-sky-title)
 
 ## University team projects
 
