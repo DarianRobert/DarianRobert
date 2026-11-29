@@ -14,6 +14,14 @@ I designed the study experience and directed the AI-assisted implementation in C
 
 [View source and setup guide](https://github.com/DarianRobert/Known-Sky) · [Download for Windows x64](https://github.com/DarianRobert/Known-Sky/releases/download/v1.5.1/Known_Sky_Windows_x64.zip) · [See the map preview](https://darianrobert.github.io/#known-sky-title)
 
+## Transaction Reconciliation
+
+An ASP.NET Core app for comparing a bank statement with an internal ledger. It accepts two CSV uploads, matches unique date-and-amount pairs, and flags missing or ambiguous transactions for review.
+
+The project includes a browser demo with fictional CSVs, xUnit tests, and a Docker build verified in GitHub Actions. The initial prototype was prepared with AI assistance.
+
+[Source and demo setup](https://github.com/DarianRobert/transaction-reconciliation) · [Build and API checks](https://github.com/DarianRobert/transaction-reconciliation/actions/runs/46276189786)
+
 ## University team projects
 
 These projects were developed as part of university teams. The links below point to my copies, with team credits preserved.
